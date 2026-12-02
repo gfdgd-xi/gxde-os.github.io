@@ -28,12 +28,12 @@ Official download: https://repo.gxde.top/ISO/
 
 ### Legacy / Less Common Architecture Version Archive:
 
-Mirror site (ZhiYuanMirrors): https://mirrors.jiangzhiyuan.cloud/zymone/GXDEOS/  
 Sourceforge: https://sourceforge.net/projects/gxde-os/files/  
-Cloud drive download address 1: https://www.123865.com/s/pDSKVv-gVPWv  
-Cloud drive download address 2: https://www.123684.com/s/pDSKVv-gVPWv  
-Cloud drive download address 3: https://ctfile.gfdgdxi.top/d/31540479-66220399-11ab95?p=2061 (Access password: 2061)
+Cloud drive download address: https://ctfile.gfdgdxi.top/d/31540479-66220399-11ab95?p=2061 (Access password: 2061)  
 
+Tiny Computer GXDE Edition (Android): [Click here to get the installation package](/en/install/install#install-gxde-on-android-phone-pads)  
+WSL(Windows): [Click here to get the installation package](https://www.gxde.top/en/install/install#using-gxde-on-windows)  
+LSG(Other Linux Distributions): [Click here to get the installation package](https://www.gxde.top/en/install/install#using-gxde-on-other-linux-distributions)  
 
  **Note: Due to insufficient server space, the 15.15.3 image has been saved to other platforms**
 

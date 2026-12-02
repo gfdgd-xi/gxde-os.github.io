@@ -31,11 +31,12 @@
 
 ### 旧版/不常用架构版本存档: 
 
-镜像站（致远镜像站）：https://mirrors.jiangzhiyuan.cloud/zymone/GXDEOS/  
-Sourceforge：https://sourceforge.net/projects/gxde-os/files/  
-网盘下载地址1：https://www.123865.com/s/pDSKVv-gVPWv  
-网盘下载地址2：https://www.123684.com/s/pDSKVv-gVPWv  
-网盘下载地址3：https://ctfile.gfdgdxi.top/d/31540479-66220399-11ab95?p=2061 (访问密码: 2061)  
+Sourceforge：https://sourceforge.net/projects/gxde-os/files/   
+网盘下载地址：https://ctfile.gfdgdxi.top/d/31540479-66220399-11ab95?p=2061 (访问密码: 2061)  
+小小电脑 GXDE 版（Android）：[点击这里获取安装包](/install/install#%E5%9C%A8-android-%E4%B8%8A%E4%BD%BF%E7%94%A8-gxde)  
+WSL（Windows）：[点击这里获取安装包](/install/install#%E5%9C%A8-windows-%E4%B8%8A%E4%BD%BF%E7%94%A8-gxde)  
+LSG（其它Linux发行版）：[点击这里获取安装包](/install/install#%E5%9C%A8%E5%85%B6%E5%AE%83-linux-%E5%8F%91%E8%A1%8C%E7%89%88%E4%BD%BF%E7%94%A8-gxde)  
+
  **注：因服务器空间不足，15.15.3镜像已保存到其它平台** 
 
 **GXDE 尚不完美，安装前请务必检查[常见问题](faq.md)**
